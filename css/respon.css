@@ -1,0 +1,132 @@
+@media screen and (min-width:1000px){
+    .open-menu,
+    .close-menu,
+    .overlay{
+        display: none;
+    }
+
+    .links{
+        position: static;
+        width: auto;
+        height: auto;
+        flex-direction: row;
+        align-items: center;
+        padding: 0;
+        right: 0;
+    } 
+
+    .links ul{
+        flex-direction: row;
+        align-items: center;
+        margin-top: 0;
+    }
+
+    .btn{
+        margin-top: 0;
+        margin-left: 20px;
+    }
+   .md-50{
+ width: 50%; 
+   }
+   .md-40{
+ width: 40%; 
+   }
+   .md-70{
+    width: 70%;
+   }
+   .md-65{
+    width: 65%;
+   }
+   .md-30{
+    width: 30%;
+   }
+
+   .hero{
+    display: flex;
+    flex-flow: row wrap;
+    justify-content: space-between;
+   }
+   .item-img{
+    margin-top: 140px;
+    transform: rotate(4deg);
+    
+   }
+   .itemforimg{
+    top: -8px;
+}
+.item-img img{
+height: 400px;
+ object-fit: cover;
+}
+.three{
+    left: 500px;
+}
+.ARTICLE {
+       display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+}
+.content-article2{
+    position: sticky;
+    top: 90px;
+}
+.fresh{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border: 2px solid black; 
+    box-shadow: 3px 4px 0 0 black;
+    background-color: black;
+    color: white;
+    transform: rotate(5deg);
+    margin-left: 50px;
+    margin-top: 50px;    
+    margin-bottom: 20px;
+}
+.titel{
+    display: flex;
+    justify-content: space-between;
+}
+.content-article2{
+    margin-top: 40px;
+}
+.Authors{
+    display: flex;
+    flex-flow: row wrap;
+    justify-content: space-between;
+}
+.Communities{
+    display: flex;
+    justify-content: space-between;
+}
+.footer-flex{
+    display: flex;
+    flex-flow: row;
+    justify-content: space-between;
+}
+.footer-box h3{
+    margin-top: 0px;
+}
+.article{
+    display: flex;
+    flex-flow: row;
+}
+.icon ul{
+    display: flex;
+    flex-flow: row wrap;
+    justify-content: space-between;
+    margin-top: 20px;
+}
+.img-article img{
+    width: 80%;
+}
+.OPEN{
+    display: none;
+}
+.links i{
+    display: block;
+}
+ .btn-1 i{
+        display: none;
+    }
+}
